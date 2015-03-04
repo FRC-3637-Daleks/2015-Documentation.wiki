@@ -1,0 +1,24 @@
+###Pinout
+
+ 1  3  5  7  9 11 13 15 17 19  
+ 2  4  6  8 10 12 14 16 18 20  
+
+1,2,3,5 - GND  
+17,19,20 - PWR  
+
+###Parts
+Display - CSM-57211E  
+http://pdf.eepw.com.cn/C20101206/da65ae53c637c18f4120e7f6b7c30e9a.pdf
+
+Flip Flop - SN74LS273N  
+http://datasheet.octopart.com/SN74LS273N-Texas-Instruments-datasheet-8442003.pdf\
+
+Darlington Transistor Array - ULN2003A  
+http://www.ti.com/lit/ds/symlink/uln2003a.pdf
+
+8-bit Addressable Latch - 74LS259  
+http://www.skot9000.com/ttl/datasheets/259.pdf
+
+PNP Darlington - STA402A  
+http://www.semicon.sanken-ele.co.jp/sk_content/sta402a_ds_en.pdf
+
