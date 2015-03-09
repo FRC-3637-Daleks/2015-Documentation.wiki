@@ -10,6 +10,9 @@
 11 - 74LS138 A1  
 13 - 74LS138 A2  
 
+7 - 74LS138 E1 (Active low)  
+15 - 74LS138 E2 (Active low)  
+
 ###Parts
 Display - CSM-57211E  
 http://pdf.eepw.com.cn/C20101206/da65ae53c637c18f4120e7f6b7c30e9a.pdf
