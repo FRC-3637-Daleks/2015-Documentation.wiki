@@ -13,6 +13,16 @@
 7 - 74LS138 E1 (Active low)  
 15 - 74LS138 E2 (Active low)  
 
+4 - 74LS259 (Both) Data  
+6 - 74LS259 (Both) A1  
+8 - 74LS259 (Both) A2  
+10 - 74LS259 (Both) A3  
+
+12 - SN74LS273N 3D  
+14 - SN74LS273N 1D  
+16 - SN74LS273N 2D  
+18 - SN74LS273N CLR  
+
 ###Parts
 Display - CSM-57211E  
 http://pdf.eepw.com.cn/C20101206/da65ae53c637c18f4120e7f6b7c30e9a.pdf
