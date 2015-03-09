@@ -1,28 +1,16 @@
 ###Pinout
-
- 1  3  5  7  9 11 13 15 17 19  
- 2  4  6  8 10 12 14 16 18 20  
-
-1,2,3,5 - GND  
-17,19,20 - PWR  
-
-9 - 74LS138 A0  
-11 - 74LS138 A1  
-13 - 74LS138 A2  
-
-7 - 74LS138 E1 (Active low)  
-15 - 74LS138 E2 (Active low)  
-
-4 - 74LS259 (Both) Data  
-6 - 74LS259 (Both) A1  
-8 - 74LS259 (Both) A2  
-10 - 74LS259 (Both) A3  
-
-12 - SN74LS273N 3D  
-14 - SN74LS273N 1D  
-16 - SN74LS273N 2D  
-18 - SN74LS273N CLR  
-
+                          _____
+                    GND -|01 02|- GND
+                    GND -|03 04|- 74LS259 (Both) Data
+                    GND -|05 06|- 74LS259 (Both) A0  
+74LS138 E1 (Active low) -|07 08|- 74LS259 (Both) A1  
+             74LS138 A0 -|09 10|- 74LS259 (Both) A2  
+             74LS138 A1 -|11 12|- SN74LS273N 3D  
+             74LS138 A2 -|13 14|- SN74LS273N 1D  
+74LS138 E2 (Active low) -|15 16|- SN74LS273N 2D  
+                     5V -|17 18|- SN74LS273N CLR
+                     5V -|19 20|- 5V 
+                          ‾‾‾‾‾
 ###Parts
 Display - CSM-57211E  
 http://pdf.eepw.com.cn/C20101206/da65ae53c637c18f4120e7f6b7c30e9a.pdf
